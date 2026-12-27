@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+*.db
+*.sqlite3
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+DEMO_VIDEO_SCRIPT.md
+FINAL_SUBMISSION_GUIDE.pdf
+GITHUB_GUIDE.md
